@@ -1,0 +1,17 @@
+version: "3.9"
+services:
+  postgres:
+    container_name: buildings_postgres
+    image: postgres:16
+    restart: always
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: buildings_db
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin
+    volumes:
+      - buildings_pgdata:/var/lib/postgresql/data
+
+volumes:
+  buildings_pgdata:
