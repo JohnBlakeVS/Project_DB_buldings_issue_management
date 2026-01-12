@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏠 Système de gestion des problèmes résidentiels
 
 ## 📋 Prérequis
@@ -168,3 +169,7 @@ netstat -ano | findstr :5432
 
 # Mac/Linux
 lsof 
+=======
+# Project_DB_buldings_issue_management
+Projet Génie Logiciel + DB relationnelles
+>>>>>>> c3cd53d53b67d334adf670d34fbb41de44cc3368
